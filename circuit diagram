@@ -1,0 +1,19 @@
+CIRCUIT CONNECTIONS
+LM35 Temperature Sensor
+LM35 Pin
+Arduino
+VCC
+5V
+OUT
+A0
+GND
+GND
+Push Button
+Button Pin
+Arduino
+One side
+Digital Pin 2
+Other side
+GND
+10kΩ resistor
+Between Pin 2 and 5V (Pull-up)
